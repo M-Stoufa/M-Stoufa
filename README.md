@@ -1,4 +1,4 @@
-## Hi, I'm Mustapha 👋
+## Hi, I'm Stoufa 👋
 
 Full-stack developer and student based in Tunisia. I build fast, accessible web
 products — and small native Windows tools when the browser is the wrong tool.
